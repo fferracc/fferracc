@@ -7,7 +7,7 @@
 I design and build learning systems, educational robotics programmes and workflow automations for organisations working with children, young people and adults developing digital skills. I work in English and Spanish.
 
 [![Portfolio Website](https://img.shields.io/badge/Portfolio-fferracc.github.io-0f172a?style=flat-square&logo=github)](https://fferracc.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Franco%20Ferrari--Accardi-0a66c2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/franco-ferrari-accardi-2056a461/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Franco%20Ferrari--Accardi-0a66c2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/francoferrariaccardi/)
 
 <br clear="right"/>
 
